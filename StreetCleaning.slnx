@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StreetCleaning.Cli/StreetCleaning.Cli.csproj" />
+    <Project Path="src/StreetCleaning.Core/StreetCleaning.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/StreetCleaning.Tests/StreetCleaning.Tests.csproj" />
+  </Folder>
+</Solution>

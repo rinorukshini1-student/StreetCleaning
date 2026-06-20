@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+[Bb]uild/
+artifacts/
+
+# IDE
+.vs/
+.idea/
+*.user
+
+# Test / coverage
+TestResults/
+coverage/
+*.coverage
+
+# OS
+Thumbs.db
+.DS_Store
